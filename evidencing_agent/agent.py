@@ -8,7 +8,7 @@ from .sub_agents.triage.agent import triage_agent, TriageResult
 from .sub_agents.evidencing_workflow.agent import evidencing_workflow_agent
 from .sub_agents.chitchat.agent import chitchat_agent
 
-# --- The Presentation Agent (UPGRADED with Citation Capability) ---
+
 final_presentation_agent = Agent(
     name="FinalPresentationAgent",
     model="gemini-2.5-flash",
@@ -28,7 +28,7 @@ final_presentation_agent = Agent(
 )
 
 
-# --- The Root Orchestrator Agent ---
+
 class EvidencingCoordinator(BaseAgent):
     async def _run_async_impl(
         self, ctx: InvocationContext
